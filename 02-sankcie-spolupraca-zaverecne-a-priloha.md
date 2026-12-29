@@ -72,6 +72,12 @@ Paragraf 8 upravuje **iné správne delikty** — objektívne zodpovedné poruš
 
 Príklad: E-shop s chemikáliami predá zákazníkovi peroxid vodíka s koncentráciou nad prahovou hodnotou bez akéhokoľvek overenia jeho postavenia. Obvodný banský úrad mu uloží pokutu podľa odseku 2 písm. b) najmenej vo výške 5 000 eur; pri určení konkrétnej výšky prihliadne napríklad na to, či išlo o ojedinelý prípad, alebo o systémový nedostatok internetového predaja.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Asan/5/2018](https://obcan.justice.sk/content/public/item/6ad94cbd-6218-41c3-8edf-300128c1325c) — 20. 8. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Asan-5-2018.md)
+  > „Orgán verejnej správy je pri ukladaní sankcie povinný prihliadať na zákonnom (taxatívne) stanovené kritériá a týmito sú podľa § 8 ods. 2 zák. č. 262/2014 Z.z. závažnosť protiprávneho konania, spôsob, čas a následky protiprávneho konania (teda nie „možné následky“). V tejto súvislosti je potrebné vychádzať z toho, že výška uloženej sankcie je vecou voľnej úvahy orgánu verejnej správy. To však neznamená, že orgán verejnej správy nie je povinný v odôvodnení svojho rozhodnutia uviesť, akými úvahami sa spravoval pri posúdení zákonných kritérií ustanovených v § 8 ods. 2 zák. č. 262/2014 Z.z. a na aké skutočnosti a dôkazy v takomto prípade pri posudzovaní zákonných kritérií prihliadol, pričom nepostačuje všeobecný odkaz na tieto kritériá. Je potrebné, aby z odôvodnenia rozhodnutia bolo zrejmé, ako a na základe čoho orgán verejnej správy posúdil závažnosť protiprávneho konania, spôsob, čas a následky protiprávneho konania a aby tieto vyhodnotil s prihliadnutím na špecifické okolnosti daného prípadu.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 8 (pokutu ukladala Slovenská obchodná inšpekcia v inom rozpätí); rovnaké kritériá určovania výšky pokuty obsahuje aktuálne znenie v § 8 ods. 4.
+
 ### § 9 — Priestupky
 
 **Znenie predpisu:**
